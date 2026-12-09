@@ -1,5 +1,11 @@
 # react-native-nitro-thermal
 
+## 0.1.2
+
+### Patch Changes
+
+- [#10](https://github.com/picked-frames/react-native-nitro-thermal/pull/10) [`f09fe95`](https://github.com/picked-frames/react-native-nitro-thermal/commit/f09fe957ded1fe1aba43db82d09741d47379aac4) Thanks [@picked-frames](https://github.com/picked-frames)! - Update the Nitro Modules toolchain (`react-native-nitro-modules` + `nitrogen`) to 0.37.2 and regenerate the native bindings. The `react-native-nitro-modules` peer range is now `>=0.37.2 <0.38.0`.
+
 ## 0.1.1
 
 ### Patch Changes
