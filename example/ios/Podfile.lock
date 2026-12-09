@@ -226,7 +226,7 @@ PODS:
   - hermes-engine (250829098.0.14):
     - hermes-engine/Pre-built (= 250829098.0.14)
   - hermes-engine/Pre-built (250829098.0.14)
-  - NitroModules (0.36.1):
+  - NitroModules (0.37.2):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -249,7 +249,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - NitroThermal (0.1.0):
+  - NitroThermal (0.1.1):
     - hermes-engine
     - NitroModules
     - RCTRequired
@@ -2479,8 +2479,8 @@ SPEC CHECKSUMS:
   EXUpdatesInterface: 92d2aa5194b6fb93ca8ab749db75665cb28b2e60
   FBLazyVector: b3e7ad108f0d882e30445c5527d774e3fd432f3d
   hermes-engine: 5442e32b3cdc197e121ae0d1ed765c420a92cd45
-  NitroModules: b4174dd303728e16ad1afb79f64c1a5c69a3b373
-  NitroThermal: c15585be2c251bace60519685f0d1b53b29d7ee1
+  NitroModules: 5cd4cd681ddfbf7023b720bb042ff06345acce76
+  NitroThermal: 8e906c1d1698c4877d6d18d7453ed694d5cbac02
   RCTDeprecation: 2a74a2c57675e64419bd89078efde81f7c1de90b
   RCTRequired: 30451112e6fef4e6f31b4e7eee0845156e35e4b0
   RCTSwiftUI: 5aaf0b07e747ba749dc6acc94d8bd41eea4b570f
