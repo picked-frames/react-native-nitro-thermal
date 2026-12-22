@@ -1,6 +1,6 @@
 {
   "name": "nitro-thermal",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Monitor the thermal state of iOS and Android devices in NitroUI apps",
   "type": "module",
   "exports": {
