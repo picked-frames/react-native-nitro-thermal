@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "classes": {
+    "ThermalMonitor": {
+      "android": {
+        "implementation": {
+          "className": "HybridThermalMonitor"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridThermalMonitor"
+        },
+        "language": "swift"
+      }
+    }
+  }
+}

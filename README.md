@@ -6,6 +6,8 @@
 
 Monitor the thermal state of iOS and Android devices in real-time. Built with [Nitro Modules](https://github.com/mrousavy/nitro).
 
+> Building with [NitroUI](https://nitro-ui.com)? Use [`nitro-thermal`](https://www.npmjs.com/package/nitro-thermal), the NitroUI build of this library, with the same API.
+
 ## Installation
 
 ```bash
@@ -89,7 +91,7 @@ if (state === ThermalState.CRITICAL) {
 
 ### `addThermalStateListener(listener)`
 
-Listens for thermal state changes. Returns an unsubscribe function.
+Listens for thermal state changes. Returns an unsubscribe function, which is safe to call more than once.
 
 ```typescript
 import { addThermalStateListener, ThermalState } from 'react-native-nitro-thermal';

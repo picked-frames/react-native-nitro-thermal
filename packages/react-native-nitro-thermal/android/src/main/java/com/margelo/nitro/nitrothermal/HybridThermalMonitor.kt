@@ -5,6 +5,7 @@ import android.os.PowerManager
 import androidx.annotation.Keep
 import com.facebook.proguard.annotations.DoNotStrip
 import com.margelo.nitro.NitroModules
+import java.util.concurrent.atomic.AtomicBoolean
 
 @Keep
 @DoNotStrip
@@ -32,10 +33,16 @@ class HybridThermalMonitor : HybridThermalMonitorSpec() {
             listener(mapAndroidThermalStatus(status))
         }
 
-        powerManager.addThermalStatusListener(thermalListener)
+        val manager = powerManager
+        manager.addThermalStatusListener(thermalListener)
 
+        // PowerManager throws if the same listener is removed twice, so only the first call
+        // removes it and later calls do nothing.
+        val removed = AtomicBoolean(false)
         return {
-            powerManager.removeThermalStatusListener(thermalListener)
+            if (removed.compareAndSet(false, true)) {
+                manager.removeThermalStatusListener(thermalListener)
+            }
         }
     }
 

@@ -7,6 +7,7 @@
   ],
   "scripts": {
     "specs": "npm run specs --prefix packages/react-native-nitro-thermal",
+    "specs:nitro-ui": "npm run specs --workspace nitro-thermal",
     "example": "npm run --prefix example",
     "changeset": "changeset",
     "version-packages": "changeset version",
