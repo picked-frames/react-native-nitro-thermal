@@ -1,5 +1,11 @@
 # react-native-nitro-thermal
 
+## 0.1.3
+
+### Patch Changes
+
+- [#12](https://github.com/picked-frames/react-native-nitro-thermal/pull/12) [`de76914`](https://github.com/picked-frames/react-native-nitro-thermal/commit/de769140bb6556cac4ae43744dbd072345590405) Thanks [@picked-frames](https://github.com/picked-frames)! - Fix an error on Android when the function returned by `addThermalStateListener` was called more than once. The second call threw `IllegalArgumentException: Listener was not added`, because Android throws if the same listener is removed twice. Now only the first call removes the listener and later calls do nothing, as on iOS.
+
 ## 0.1.2
 
 ### Patch Changes
