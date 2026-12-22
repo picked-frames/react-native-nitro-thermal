@@ -1,0 +1,14 @@
+node_modules/
+.nitro/
+.DS_Store
+*.tsbuildinfo
+**/xcuserdata/
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/**/build/
+android/**/.cxx/
+.env*.local
+
+# Packed by `bun run pack:library` from ../packages/nitro-thermal
+nitro-thermal.tgz

@@ -1,0 +1,79 @@
+{
+  "name": "nitro-thermal",
+  "version": "0.0.1",
+  "description": "Monitor the thermal state of iOS and Android devices in NitroUI apps",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "nitroUI": {
+    "android": {
+      "activityInitializer": "com.margelo.nitro.thermal.ThermalModule"
+    }
+  },
+  "files": [
+    "src",
+    "Package.swift",
+    "ios",
+    "android",
+    "nitrogen/generated",
+    "nitro.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "specs": "nitrogen . --out nitrogen/generated",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "nitro-ui",
+    "nitro",
+    "thermal",
+    "thermal-state",
+    "overheating",
+    "ios",
+    "android",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/picked-frames/react-native-nitro-thermal.git",
+    "directory": "packages/nitro-thermal"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/picked-frames/react-native-nitro-thermal/issues"
+  },
+  "homepage": "https://github.com/picked-frames/react-native-nitro-thermal/tree/main/packages/nitro-thermal#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "peerDependencies": {
+    "nitro-core": ">=1.0.0-alpha.nightly.137 <2.0.0",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "react": "19.3.0",
+    "typescript": "^5.8.3"
+  },
+  "prettier": {
+    "quoteProps": "consistent",
+    "singleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "es5",
+    "useTabs": false,
+    "semi": false,
+    "printWidth": 100
+  }
+}

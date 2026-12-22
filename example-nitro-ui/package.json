@@ -1,0 +1,27 @@
+{
+  "name": "nitro-thermal-example",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Modules/*"
+  ],
+  "scripts": {
+    "pack:library": "npm pack ../packages/nitro-thermal --pack-destination . --silent && mv nitro-thermal-*.tgz nitro-thermal.tgz",
+    "postinstall": "nitro-ui prepare",
+    "start": "nitro-ui start",
+    "ios": "nitro-ui ios",
+    "android": "nitro-ui android",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "nitro-ui-core": "0.7.0",
+    "nitro-ui-renderer": "0.7.0",
+    "nitro-ui-cli": "0.7.0",
+    "react": "19.3.0",
+    "nitro-thermal": "file:./nitro-thermal.tgz"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,38 @@
+name: nitro-thermal
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "packages/nitro-thermal/**"
+      - "package-lock.json"
+      - ".github/workflows/nitro-thermal.yml"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Bindings and types
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Regenerate bindings
+        run: npm run specs --workspace nitro-thermal
+
+      - name: Check bindings are committed
+        run: git diff --exit-code -- packages/nitro-thermal/nitrogen
+
+      - name: Typecheck
+        run: npm run typecheck --workspace nitro-thermal
