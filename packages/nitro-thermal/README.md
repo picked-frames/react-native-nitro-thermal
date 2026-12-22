@@ -1,6 +1,7 @@
 # nitro-thermal
 
 [![npm version](https://img.shields.io/npm/v/nitro-thermal)](https://www.npmjs.com/package/nitro-thermal)
+[![npm downloads](https://img.shields.io/npm/dm/nitro-thermal)](https://www.npmjs.com/package/nitro-thermal)
 [![license](https://img.shields.io/npm/l/nitro-thermal)](https://www.npmjs.com/package/nitro-thermal)
 
 Monitor the thermal state of iOS and Android devices in real time, in [NitroUI](https://nitro-ui.com) apps. Built with [Nitro](https://github.com/margelo/nitro) v1.
